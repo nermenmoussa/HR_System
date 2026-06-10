@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "2316307a-5c21-423c-9fec-26d05b68bb7f",
+      "name": "مدير النظام",
+      "email": "admin@hr.com",
+      "password": "$2a$10$YBIC2FMoXuZrYsjE4GK2T.ciXd9z8/dmm757iwyHRgeIHKqQHM21y",
+      "role": "admin",
+      "createdAt": "2026-06-02T19:04:24.246Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "4397df00-59e6-42e6-af96-2f3e53b57a73",
+      "name": "نيرمين موسي داود",
+      "position": "مهندس",
+      "department": "الإدارة",
+      "phone": "01003666511",
+      "email": "nermen@gmail.com",
+      "baseSalary": 9000,
+      "hireDate": "2026-06-02",
+      "status": "active",
+      "createdAt": "2026-06-02T19:07:59.798Z"
+    },
+    {
+      "id": "2de345cb-b8aa-49ac-9ec6-afbada4648fc",
+      "name": "احمد اعتراف زغيلم",
+      "position": "محاسب",
+      "department": "المحاسبة",
+      "phone": "01003666772",
+      "email": "ahmed@gmail.com",
+      "baseSalary": 5000,
+      "hireDate": "2026-06-02",
+      "status": "active",
+      "createdAt": "2026-06-02T19:15:06.728Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "eaf62170-752d-4986-8321-f85e2be467b6",
+      "employeeId": "4397df00-59e6-42e6-af96-2f3e53b57a73",
+      "employeeName": "نيرمين موسي داود",
+      "date": "2026-06-02",
+      "checkIn": "09:00",
+      "checkOut": "17:00",
+      "status": "present",
+      "hoursWorked": 8,
+      "lateMinutes": 0,
+      "notes": "",
+      "createdAt": "2026-06-02T19:11:43.352Z"
+    },
+    {
+      "id": "23a40546-f8be-4d83-9e1b-75a2fff07d21",
+      "employeeId": "4397df00-59e6-42e6-af96-2f3e53b57a73",
+      "employeeName": "نيرمين موسي داود",
+      "date": "2026-06-04",
+      "checkIn": "12:00",
+      "checkOut": "17:00",
+      "status": "late",
+      "hoursWorked": 5,
+      "lateMinutes": 180,
+      "notes": "",
+      "createdAt": "2026-06-02T19:12:19.303Z",
+      "updatedAt": "2026-06-02T19:13:16.645Z"
+    }
+  ],
+  "salaries": [],
+  "deductions": []
+}
